@@ -12,7 +12,7 @@
         "symfony/event-dispatcher": "8.1.*",
         "symfony/http-client": "8.1.*",
         "symfony/http-client-contracts": "^3.6",
-        "symfony/http-foundation": "8.1.*",
+        "symfony/http-foundation": "8.2.*",
         "symfony/http-kernel": "8.1.*",
         "symfony/security-core": "8.1.*",
         "symfony/uid": "8.1.*"
